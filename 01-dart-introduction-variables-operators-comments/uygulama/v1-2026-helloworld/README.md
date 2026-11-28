@@ -1,7 +1,7 @@
 # Antrenman (Push-Pull-Legs) Hacim & Performans Hesaplayıcısı 🏋️‍♂️
 
 > **Ders:** Mobil Programlama I (SCÜ Şarkışla UBYO - Bilişim Sistemleri ve Teknolojileri)  
-> **Modül:** `dart-language-modules / 01-dart-anatomy`  
+> **Modül:** `01-dart-introduction-variables-operators-comments`  
 > **Takım Adı:** `helloworld`  
 > **Dönem:** 2026-Güz  
 > **Versiyon:** `v1-2026-helloworld`

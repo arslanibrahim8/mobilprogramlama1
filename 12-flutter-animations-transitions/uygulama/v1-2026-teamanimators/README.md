@@ -4,7 +4,7 @@
 
 **Kurum:** Sivas Cumhuriyet Üniversitesi · Şarkışla Uygulamalı Bilimler Yüksekokulu · Bilişim Sistemleri ve Teknolojileri Bölümü  
 **Ders:** Mobil Programlama I (2026 Güz Dönemi)  
-**Modül:** `Flutter-User Inteface-Modules/06-Animations-transitions`  
+**Modül:** `12-flutter-animations-transitions`  
 **Takım:** 6. Takım — **TeamAnimators**  
 - Aydın Yiğit Oğuz  
 - Arman Dündar  
@@ -59,7 +59,7 @@ Bu proje, Flutter'daki **Animasyonlar ve Geçişler (Animations & Transitions)**
 ### Yöntem 1: Flutter SDK ile Çalıştırma (Mobil / Masaüstü / Web)
 
 ```bash
-cd "Flutter-User Inteface-Modules/06-Animations-transitions/uygulama/v1-2026-teamanimators"
+cd "12-flutter-animations-transitions/uygulama/v1-2026-teamanimators"
 flutter pub get
 flutter run
 ```
